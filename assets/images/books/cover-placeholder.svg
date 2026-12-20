@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450">
+<rect width="300" height="450" fill="#1d382b"/>
+<g fill="none" stroke="#c28245" stroke-width="3">
+<rect x="14" y="14" width="272" height="422"/>
+<path d="M150 140Q120 115 77 125V229Q120 219 150 245Q180 219 223 229V125Q180 115 150 140V245"/>
+</g>
+<text x="150" y="308" text-anchor="middle" fill="#f5efeb" font-family="Georgia,serif" font-size="30">The Athenæum</text>
+<text x="150" y="340" text-anchor="middle" fill="#f5efeb" font-family="sans-serif" letter-spacing="3" font-size="12">PUBLIC LIBRARY</text>
+</svg>

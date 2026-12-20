@@ -1,0 +1,298 @@
+/* =========================================
+   Registration Page
+   The Athenæum
+   ========================================= */
+
+.registration-page {
+    padding: clamp(20px, 3vw, 48px) 16px;
+    background: var(--color-oatmeal, #F5EFEB);
+}
+
+.registration-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    max-width: 1100px;
+    margin-inline: auto;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    background: var(--color-oatmeal);
+    box-shadow: 0 12px 40px rgba(43, 34, 27, 0.08);
+}
+
+/* Intro Section */
+
+.registration-intro {
+    display: flex;
+    align-items: center;
+    padding: clamp(18px, 3vw, 44px);
+    background: var(--color-forest);
+    color: var(--color-white);
+}
+
+.registration-intro-content {
+    width: 100%;
+}
+
+.registration-intro img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+    margin-bottom: 24px;
+}
+
+.registration-intro h2 {
+    color: inherit;
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.registration-intro p {
+    line-height: 1.75;
+    margin-bottom: 28px;
+}
+
+.registration-intro ul {
+    list-style: none;
+    display: grid;
+    gap: 16px;
+}
+
+.registration-intro li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.registration-intro svg {
+    width: 1.2rem;
+    color: var(--color-teak);
+}
+
+/* Registration Panel */
+
+.registration-panel {
+    padding: clamp(18px, 3vw, 44px);
+    min-width: 0;
+    color: #2B221B;
+}
+
+.registration-panel h1 {
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+.registration-subtitle {
+    color: #655C55;
+    margin-bottom: 16px;
+}
+
+.registration-name-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.registration-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 12px;
+    min-width: 0;
+}
+
+.registration-field label {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.registration-field input,
+.registration-field select {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    box-sizing: border-box;
+    padding: 9px 12px;
+
+    color: #2B221B;
+    background: #FFFFFF;
+
+    border: 1px solid #B7B0AA;
+    border-radius: 6px;
+
+    font: inherit;
+    font-size: 1rem;
+    line-height: 1.4;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.registration-field input:focus,
+.registration-field select:focus {
+    border-color: #945F3B;
+    outline: 2px solid #945F3B;
+    outline-offset: 2px;
+}
+
+.registration-field small {
+    color: #655C55;
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
+.sign-in-panel {
+    align-self: center;
+}
+
+.remember-choice {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.remember-choice input {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    accent-color: var(--color-forest);
+}
+
+/* Submit Button */
+
+.registration-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+
+    width: 100%;
+    min-height: 50px;
+    padding: 14px 20px;
+
+    border: none;
+    border-radius: 6px;
+
+    background: #945F3B;
+    color: #FFFFFF;
+
+    font: inherit;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.registration-button:hover {
+    background: #1D382B;
+    color: #FFFFFF;
+}
+
+.registration-button:focus-visible {
+    outline: 3px solid #945F3B;
+    outline-offset: 4px;
+}
+
+.registration-login {
+    margin-top: 12px;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.registration-login a {
+    color: #945F3B;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+/* Feedback Messages */
+
+.registration-errors {
+    background: #FDF0ED;
+    border-left: 4px solid #A33A32;
+    color: #8A2929;
+
+    padding: 16px 20px;
+    margin-bottom: 24px;
+    border-radius: 6px;
+}
+
+.registration-errors ul {
+    padding-left: 20px;
+    margin-top: 8px;
+}
+
+.registration-success {
+    background: #E2E7E4;
+    border-left: 4px solid #1D382B;
+    color: #1D382B;
+
+    padding: 20px;
+    margin-bottom: 24px;
+    border-radius: 6px;
+}
+
+.registration-success h2 {
+    margin-bottom: 12px;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 679px) {
+
+    .registration-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .registration-intro img {
+        aspect-ratio: 16 / 7;
+        margin-bottom: 16px;
+    }
+
+    .registration-intro h2,
+    .registration-intro p {
+        margin-bottom: 0;
+    }
+
+    .registration-intro ul {
+        display: none;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .registration-page {
+        padding: 20px 12px;
+    }
+
+    .registration-name-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .registration-panel {
+        padding: 24px 18px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .registration-page * {
+        transition: none;
+    }
+
+}
+
